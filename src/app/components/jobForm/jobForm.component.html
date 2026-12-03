@@ -290,11 +290,16 @@
         fieldName="Custom Skills"
         [icon]="'pi pi-book'"
         [(chips)]="job.customSkills"
+        [error]="errorMap.get('skills') !== undefined"
         pTooltip="Custom skills specifically defined for the job offer."
         tooltipPosition="top"
         showDelay="200"
         hideDelay="200"
       ></text-chips>
+
+      @if (errorMap.get("skills"); as error) {
+        <span class="danger text-xs font-italic">{{ error }}</span>
+      }
     }
   </div>
 

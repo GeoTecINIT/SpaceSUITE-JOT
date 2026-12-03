@@ -5,29 +5,22 @@
 
 .tag {
   font-size: 0.8rem;
-}
-
-.bok-tag,
-.transversal-skill-tag {
-  --p-tag-primary-color: var(--primary-color);
-}
-
-.bok-tag:hover,
-.transversal-skill-tag:hover {
-  --p-tag-primary-color: white;
-}
-
-.skill-tag {
   --p-tag-primary-background: var(--primary-color);
   --p-tag-primary-color: white;
 }
 
-.transversal-skill-tag {
+.link-tag {
+  font-size: 0.8rem;
+  --p-tag-primary-color: var(--primary-color);
   --p-tag-primary-background: color-mix(
     in srgb,
     var(--secondary-color) 50%,
     rgba(255, 255, 255, 0) 50%
   );
+}
+
+.link-tag:hover {
+  --p-tag-primary-color: white;
 }
 
 .custom-bar {

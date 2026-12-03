@@ -341,7 +341,7 @@ export class JobPageComponent implements OnInit, AfterViewInit, OnDestroy {
     window.open(`https://geospacebok.eu/${code}`);
   }
 
-  onClickSkill(uri: string) {
+  onClickLink(uri: string) {
     window.open(uri);
   }
 

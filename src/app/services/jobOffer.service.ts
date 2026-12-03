@@ -92,7 +92,7 @@ export class JobOfferService {
     setError(
       'skills',
       job.skills.length === 0 && job.customSkills.length === 0,
-      'At least one skill is required.',
+      'At least one skill or custom skill is required.',
     );
 
     return errors;

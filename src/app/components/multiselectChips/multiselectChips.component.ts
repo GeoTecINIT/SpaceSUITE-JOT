@@ -198,7 +198,7 @@ export class MultiselectChipsComponent implements OnInit {
   }
 
   get filterPlaceholder(): string {
-    const base = `Choose a ${this.fieldNameSingular}`;
+    const base = `Choose one or more ${this.fieldName.toLowerCase()}`;
 
     return this.allowCustom ? `${base} or specify a custom value` : base;
   }

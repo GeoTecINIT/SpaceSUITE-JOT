@@ -202,15 +202,11 @@
         >
           @for (transversalSkill of transversalSkills; track $index) {
             <p-tag
-              [class]="
-                transversalSkill.uri
-                  ? 'tag transversal-skill-tag cursor-pointer'
-                  : 'tag skill-tag'
-              "
+              [class]="transversalSkill.uri ? 'link-tag cursor-pointer' : 'tag'"
               [value]="transversalSkill.preferredLabel"
               [rounded]="true"
               (click)="
-                transversalSkill.uri && onClickSkill(transversalSkill.uri)
+                transversalSkill.uri && onClickLink(transversalSkill.uri)
               "
             />
           }
@@ -246,9 +242,10 @@
           >
             @for (dataset of datasets; track dataset.url) {
               <p-tag
-                class="tag skill-tag"
+                [class]="dataset.url ? 'link-tag cursor-pointer' : 'tag'"
                 [value]="dataset.name"
                 [rounded]="true"
+                (click)="dataset.url && onClickLink(dataset.url)"
               />
             }
           </div>
@@ -280,9 +277,10 @@
           >
             @for (tool of tools; track tool.url) {
               <p-tag
-                class="tag skill-tag"
+                [class]="tool.url ? 'link-tag cursor-pointer' : 'tag'"
                 [value]="tool.name"
                 [rounded]="true"
+                (click)="tool.url && onClickLink(tool.url)"
               />
             }
           </div>
@@ -315,11 +313,7 @@
             "
           >
             @for (language of languages; track language.code) {
-              <p-tag
-                class="tag skill-tag"
-                [value]="language.name"
-                [rounded]="true"
-              />
+              <p-tag class="tag" [value]="language.name" [rounded]="true" />
             }
           </div>
         </p-panel>
